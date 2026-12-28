@@ -10,7 +10,7 @@ public:
 
     void build(int idx, int low, int high, int arr[]){
         if (low == high){
-            seg[idx] = arr[idx];
+            seg[idx] = arr[low];
             return;
         }
 
