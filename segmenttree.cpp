@@ -17,7 +17,7 @@ public:
         int mid = (low+high)/2;
         build(2*idx+1, low, mid, arr);
         build(2*idx+2, mid+1, high, arr);
-        seg[idx] = min(2*idx+1, 2*idx+2);                  // Or seg[idx] = (2*idx+1 + 2*idx+2)
+        seg[idx] = min(seg[2*idx+1], seg[2*idx+2]);                  // Or seg[idx] = (2*idx+1 + 2*idx+2)
                                                                 // Or the comparison/storing operation I want to do
     }
 
